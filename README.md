@@ -1,4 +1,3 @@
-
 <h1 align="center">Hi 👋, I'm <a href="https://jahidhasanemon.pro.bd" target="_blank">Emon</a></h1>
 
 <h3 align="center">Independent Developer | Product Builder | Technology Enthusiast</h3>
@@ -59,14 +58,41 @@
 
 <h2 align="center">📊 GitHub Statistics</h2>
 
-<p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=worst-emon&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats"/>
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=worst-emon&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
-</p>
+<table>
+    <tr align="center">
+        <td rowspan="4">
+            <img src="https://raw.githubusercontent.com/worst-emon/worst-emon/main/src/metric.svg">
+        </td>
+        <td>
+            <img src="https://raw.githubusercontent.com/worst-emon/worst-emon/main/src/random-code-snippet.svg">
+        </td>
+    </tr>
+    <tr align="center">
+        <td>
+            <img src="https://raw.githubusercontent.com/worst-emon/worst-emon/main/src/languages.svg">
+        </td>
+    </tr>
+    <tr align="center">
+        <td>
+            <img src="https://raw.githubusercontent.com/worst-emon/worst-emon/main/src/pr-issue.svg">
+        </td>
+    </tr>
+    <tr align="center">
+        <td>
+            <img src="https://raw.githubusercontent.com/worst-emon/worst-emon/main/src/habits-facts.svg">
+        </td>
+    </tr>
+    <!-- WakaTime use korle ei row ta uncomment korun, ar upore rowspan="5" din
+    <tr align="center">
+        <td>
+            <img src="https://raw.githubusercontent.com/worst-emon/worst-emon/main/src/wakatime.svg">
+        </td>
+    </tr>
+    -->
+</table>
 
-<p align="center">
-  <img width="80%" src="https://streak-stats.demolab.com?user=worst-emon&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
-</p>
+<img src="https://raw.githubusercontent.com/worst-emon/worst-emon/main/src/followers.svg" />
+<img src="https://raw.githubusercontent.com/worst-emon/worst-emon/output/github-contribution-grid-snake.svg" />
 
 ---
 
