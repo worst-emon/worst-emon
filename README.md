@@ -1,45 +1,47 @@
-<img src="https://wsrv.nl/?url=github.com/worst-emon.png&w=200&h=200&fit=cover&mask=circle" alt="profile picture" align="right" width="100" />
+<p align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Jahid%20Hasan%20Emon&fontSize=42&fontColor=ffffff&fontAlignY=36" alt="Jahid Hasan Emon" />
+</p>
 
-<h1>Hi, I'm Emon!</h1>
+<h3 align="center">Independent Developer &nbsp;•&nbsp; Product Builder &nbsp;•&nbsp; Technology Enthusiast</h3>
 
-<h4><a href="https://github.com/worst-emon.gpg"><code>My public GPG key</code></a></h4>
+<p align="center">
+  <a href="https://jahidhasanemon.pro.bd"><img src="https://img.shields.io/badge/Portfolio-jahidhasanemon.pro.bd-2c5364?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+  <img src="https://komarev.com/ghpvc/?username=worst-emon&label=Profile%20views&color=2c5364&style=for-the-badge" alt="Profile views" />
+</p>
 
-<table>
-    <tr align="center">
-        <td rowspan="4">
-            <img src="https://raw.githubusercontent.com/worst-emon/worst-emon/main/src/metric.svg">
-        </td>
-        <td>
-            <img src="https://raw.githubusercontent.com/worst-emon/worst-emon/main/src/random-code-snippet.svg">
-        </td>
-    </tr>
-    <tr align="center">
-        <td>
-            <img src="https://raw.githubusercontent.com/worst-emon/worst-emon/main/src/languages.svg">
-        </td>
-    </tr>
-    <tr align="center">
-        <td>
-            <img src="https://raw.githubusercontent.com/worst-emon/worst-emon/main/src/pr-issue.svg">
-        </td>
-    </tr>
-    <tr align="center">
-        <td>
-            <img src="https://raw.githubusercontent.com/worst-emon/worst-emon/main/src/habits-facts.svg">
-        </td>
-    </tr>
-    <!-- WakaTime use korle ei row ta uncomment korun, ar upore rowspan="5" din
-    <tr align="center">
-        <td>
-            <img src="https://raw.githubusercontent.com/worst-emon/worst-emon/main/src/wakatime.svg">
-        </td>
-    </tr>
-    -->
-</table>
+## About Me
 
-<img src="https://raw.githubusercontent.com/worst-emon/worst-emon/main/src/followers.svg" />
-<img src="https://raw.githubusercontent.com/worst-emon/worst-emon/output/github-contribution-grid-snake.svg" />
+I build software, web applications and useful digital products, and I like turning creative ideas into practical solutions.
 
-<!-- Buy Me a Coffee account thakle uncomment korun
-<a href="https://www.buymeacoffee.com/YOUR_BMC_NAME"><img src="https://img.buymeacoffee.com/button-api/?text=Buy me a coffee&emoji=&slug=YOUR_BMC_NAME&button_colour=FFDD00&font_colour=000000&font_family=Comic&outline_colour=000000&coffee_colour=ffffff" alt="Buy me a coffee" align="right"/></a>
--->
+- 💻 Working on desktop applications, developer utilities and web-based tools
+- 🔭 Currently exploring **SnipIQ, SubnetIQ, Prefixly and ToolIQ**
+- 🌱 Always learning, experimenting and improving
+
+## Featured Projects
+
+| Project | Project |
+| :---: | :---: |
+| [**SnipIQ**](https://github.com/worst-emon/SnipIQ) | [**SubnetIQ**](https://github.com/worst-emon/SubnetIQ) |
+| [**Prefixly**](https://github.com/worst-emon/Prefixly) | [**Emon2.0**](https://github.com/worst-emon/Emon2.0) |
+| [**Bachelor.com**](https://github.com/worst-emon/bachelor-dot-com) | [**MikroTik CLI Generator**](https://github.com/worst-emon/mikrotik_CLI_Genarator) |
+
+## Tech Stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,js,ts,html,css,react,tailwind,git,github,linux,vscode" alt="Python, JavaScript, TypeScript, HTML, CSS, React, Tailwind, Git, GitHub, Linux, VS Code" />
+</p>
+
+## GitHub Activity
+
+<p align="center">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=worst-emon&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
+  <img width="49%" src="https://streak-stats.demolab.com?user=worst-emon&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+</p>
+
+<p align="center">
+  <img width="100%" src="https://raw.githubusercontent.com/worst-emon/worst-emon/output/github-contribution-grid-snake.svg" alt="Contribution snake animation" />
+</p>
+
+---
+
+<p align="center"><i>Building ideas into things that work.</i></p>
