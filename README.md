@@ -28,7 +28,7 @@ I build software, web applications and useful digital products, and I like turni
 ## Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,js,ts,html,css,react,tailwind,git,github,linux,vscode" alt="Python, JavaScript, TypeScript, HTML, CSS, React, Tailwind, Git, GitHub, Linux, VS Code" />
+  <img src="https://skillicons.dev/icons?i=python,js,ts,html,css,react,tailwind,git,github,linux,vscode" height="32" alt="Python, JavaScript, TypeScript, HTML, CSS, React, Tailwind, Git, GitHub, Linux, VS Code" />
 </p>
 
 ## GitHub Activity
