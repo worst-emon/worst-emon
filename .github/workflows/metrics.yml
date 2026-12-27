@@ -1,0 +1,75 @@
+name: Metrics
+on:
+  schedule:
+    - cron: "0 0 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  metrics:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Main profile card
+        uses: lowlighter/metrics@latest
+        with:
+          token: ${{ secrets.METRICS_TOKEN }}
+          filename: src/metric.svg
+          base: header, activity, community, repositories, metadata
+          config_timezone: Asia/Dhaka
+
+      - name: Random code snippet
+        uses: lowlighter/metrics@latest
+        with:
+          token: ${{ secrets.METRICS_TOKEN }}
+          filename: src/random-code-snippet.svg
+          base: ""
+          plugin_code: yes
+
+      - name: Languages
+        uses: lowlighter/metrics@latest
+        with:
+          token: ${{ secrets.METRICS_TOKEN }}
+          filename: src/languages.svg
+          base: ""
+          plugin_languages: yes
+
+      - name: Pull requests and issues
+        uses: lowlighter/metrics@latest
+        with:
+          token: ${{ secrets.METRICS_TOKEN }}
+          filename: src/pr-issue.svg
+          base: ""
+          plugin_followup: yes
+          plugin_followup_sections: repositories, user
+
+      - name: Coding habits
+        uses: lowlighter/metrics@latest
+        with:
+          token: ${{ secrets.METRICS_TOKEN }}
+          filename: src/habits-facts.svg
+          base: ""
+          plugin_habits: yes
+          plugin_habits_facts: yes
+          plugin_habits_charts: yes
+          config_timezone: Asia/Dhaka
+
+      - name: Followers
+        uses: lowlighter/metrics@latest
+        with:
+          token: ${{ secrets.METRICS_TOKEN }}
+          filename: src/followers.svg
+          base: ""
+          plugin_people: yes
+          plugin_people_types: followers
+
+      # WakaTime use korle uncomment korun (WAKATIME_TOKEN secret lagbe)
+      # - name: WakaTime
+      #   uses: lowlighter/metrics@latest
+      #   with:
+      #     token: ${{ secrets.METRICS_TOKEN }}
+      #     filename: src/wakatime.svg
+      #     base: ""
+      #     plugin_wakatime: yes
+      #     plugin_wakatime_token: ${{ secrets.WAKATIME_TOKEN }}
