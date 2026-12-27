@@ -19,11 +19,14 @@ I build software, web applications and useful digital products, and I like turni
 
 ## Featured Projects
 
-| Project | Project |
-| :---: | :---: |
-| [**SnipIQ**](https://github.com/worst-emon/SnipIQ) | [**SubnetIQ**](https://github.com/worst-emon/SubnetIQ) |
-| [**Prefixly**](https://github.com/worst-emon/Prefixly) | [**Emon2.0**](https://github.com/worst-emon/Emon2.0) |
-| [**Bachelor.com**](https://github.com/worst-emon/bachelor-dot-com) | [**MikroTik CLI Generator**](https://github.com/worst-emon/mikrotik_CLI_Genarator) |
+<p align="center">
+  <a href="https://github.com/worst-emon/SnipIQ"><img width="49%" src="./profile/SnipIQ.svg" alt="SnipIQ" /></a>
+  <a href="https://github.com/worst-emon/SubnetIQ"><img width="49%" src="./profile/SubnetIQ.svg" alt="SubnetIQ" /></a>
+  <a href="https://github.com/worst-emon/Prefixly"><img width="49%" src="./profile/Prefixly.svg" alt="Prefixly" /></a>
+  <a href="https://github.com/worst-emon/Emon2.0"><img width="49%" src="./profile/Emon2.0.svg" alt="Emon2.0" /></a>
+  <a href="https://github.com/worst-emon/bachelor-dot-com"><img width="49%" src="./profile/bachelor-dot-com.svg" alt="bachelor-dot-com" /></a>
+  <a href="https://github.com/worst-emon/mikrotik_CLI_Genarator"><img width="49%" src="./profile/mikrotik_CLI_Genarator.svg" alt="mikrotik_CLI_Genarator" /></a>
+</p>
 
 ## Tech Stack
 
