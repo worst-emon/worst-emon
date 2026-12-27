@@ -1,12 +1,12 @@
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Jahid%20Hasan%20Emon&fontSize=42&fontColor=ffffff&fontAlignY=36" alt="Jahid Hasan Emon" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:1f6feb&height=200&section=header&text=Jahid%20Hasan%20Emon&fontSize=42&fontColor=ffffff&fontAlignY=36" alt="Jahid Hasan Emon" />
 </p>
 
 <h3 align="center">Independent Developer &nbsp;•&nbsp; Product Builder &nbsp;•&nbsp; Technology Enthusiast</h3>
 
 <p align="center">
-  <a href="https://jahidhasanemon.pro.bd"><img src="https://img.shields.io/badge/Portfolio-jahidhasanemon.pro.bd-2c5364?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
-  <img src="https://komarev.com/ghpvc/?username=worst-emon&label=Profile%20views&color=2c5364&style=for-the-badge" alt="Profile views" />
+  <a href="https://jahidhasanemon.pro.bd"><img src="https://img.shields.io/badge/Portfolio-jahidhasanemon.pro.bd-1f6feb?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+  <img src="https://komarev.com/ghpvc/?username=worst-emon&label=Profile%20views&color=1f6feb&style=for-the-badge" alt="Profile views" />
 </p>
 
 ## About Me
@@ -38,7 +38,7 @@ I build software, web applications and useful digital products, and I like turni
 
 <p align="center">
   <img width="49%" src="./profile/stats.svg" alt="GitHub stats" />
-  <img width="49%" src="https://streak-stats.demolab.com?user=worst-emon&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+  <img width="49%" src="https://streak-stats.demolab.com?user=worst-emon&theme=github-dark-blue&hide_border=true" alt="GitHub streak" />
 </p>
 
 <p align="center">
