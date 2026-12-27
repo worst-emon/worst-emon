@@ -34,7 +34,7 @@ I build software, web applications and useful digital products, and I like turni
 ## GitHub Activity
 
 <p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=worst-emon&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
+  <img width="49%" src="./profile/stats.svg" alt="GitHub stats" />
   <img width="49%" src="https://streak-stats.demolab.com?user=worst-emon&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 </p>
 
