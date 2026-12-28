@@ -1,0 +1,44 @@
+name: Update pet
+
+on:
+  schedule:
+    - cron: "0 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Download images
+        env:
+          BASE: ${{ vars.PET_BASE }}
+        run: |
+          mkdir -p assets
+          get() {
+            curl -fsSL --retry 3 "$BASE/$1?username=worst-emon&mode=$3$4&v=$(date +%s)" -o tmp.svg
+            grep -q "<svg" tmp.svg
+            mv tmp.svg "assets/$2-$3.svg"
+          }
+          for m in light dark; do
+            for n in device about stack log; do
+              get "pet-$n" "pet-$n" "$m" ""
+            done
+            i=0
+            for r in SnipIQ SubnetIQ KOLOM Emon2.0 Prefixly; do
+              get pet-card "pet-card-$i" "$m" "&i=$i&r=$r"
+              i=$((i+1))
+            done
+          done
+
+      - name: Commit changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if [ -f README.new.md ]; then mv README.new.md README.md; fi
+          git add -A assets README.md README.new.md 2>/dev/null || git add -A assets README.md
+          git diff --cached --quiet || (git commit -m "Update pet images" && git push)
