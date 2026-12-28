@@ -25,4 +25,4 @@
 
 <a href="https://github.com/worst-emon">GitHub</a>
 
-<sub>Code Pet · fed by my real contributions · made with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub>
+
