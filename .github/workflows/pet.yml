@@ -39,6 +39,5 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          if [ -f README.new.md ]; then mv README.new.md README.md; fi
-          git add -A assets README.md README.new.md 2>/dev/null || git add -A assets README.md
+          git add assets
           git diff --cached --quiet || (git commit -m "Update pet images" && git push)
