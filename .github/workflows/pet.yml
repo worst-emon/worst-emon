@@ -37,6 +37,9 @@ jobs:
             done
           done
 
+      - name: Show the new repository name
+        run: sed -i "s/Emon2\.0/Emon-Portfolio/g" assets/pet-card-*.svg
+
       - name: Commit changes
         run: |
           git config user.name "github-actions[bot]"
