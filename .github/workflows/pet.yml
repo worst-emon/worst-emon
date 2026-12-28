@@ -29,7 +29,7 @@ jobs:
               get "pet-$n" "pet-$n" "$m" ""
             done
             i=0
-            for r in SnipIQ SubnetIQ KOLOM Emon2.0 Prefixly; do
+            for r in SnipIQ SubnetIQ KOLOM Emon-Portfolio Prefixly; do
               get pet-card "pet-card-$i" "$m" "&i=$i&r=$r"
               i=$((i+1))
             done
