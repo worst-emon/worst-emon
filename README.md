@@ -1,50 +1,28 @@
-<p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:1f6feb&height=200&section=header&text=Jahid%20Hasan%20Emon&fontSize=42&fontColor=ffffff&fontAlignY=36" alt="Jahid Hasan Emon" />
-</p>
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-device?username=worst-emon&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/pet-device?username=worst-emon&mode=dark&v=2026-11-11" width="100%" alt="Md Jahid Hasan Emon's code pet" />
+</picture>
 
-<h3 align="center">Independent Developer &nbsp;•&nbsp; Product Builder &nbsp;•&nbsp; Technology Enthusiast</h3>
+<sub>My pet grows with my real contributions: a 13-week streak fills its meter, a full year of weeks makes it glow, and two quiet weeks put it to sleep until my next commit.</sub>
 
-<p align="center">
-  <a href="https://jahidhasanemon.pro.bd"><img src="https://img.shields.io/badge/Portfolio-jahidhasanemon.pro.bd-1f6feb?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
-  <img src="https://komarev.com/ghpvc/?username=worst-emon&label=Profile%20views&color=1f6feb&style=for-the-badge" alt="Profile views" />
-</p>
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-about?username=worst-emon&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/pet-about?username=worst-emon&mode=dark&v=2026-11-11" width="100%" alt="About Md Jahid Hasan Emon: Frontend or full-stack engineer" />
+</picture>
 
-## About Me
+<a href="https://github.com/worst-emon/SnipIQ"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-card?username=worst-emon&i=0&r=SnipIQ&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/pet-card?username=worst-emon&i=0&r=SnipIQ&mode=dark&v=2026-11-11" width="49%" alt="SnipIQ: Lightweight Windows screenshot &amp; annotation tool with OCR text extractor and color picker. Built with Python &amp; PyQt6." /></picture></a> <a href="https://github.com/worst-emon/SubnetIQ"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-card?username=worst-emon&i=1&r=SubnetIQ&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/pet-card?username=worst-emon&i=1&r=SubnetIQ&mode=dark&v=2026-11-11" width="49%" alt="SubnetIQ: Modern IPv4 Subnet &amp; VLSM Calculator with real-time ISP/ASN lookup and MikroTik CLI export.  A high-performance IPv4 subnet calculator with VLSM planner and MikroTik RouterOS script generator.  Sleek, engineer-focused IPv4 subnet calculator featuring RFC 1918 detection, ASN lookup, and MikroTik CLI export." /></picture></a>
+<a href="https://github.com/worst-emon/Prefixly"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-card?username=worst-emon&i=2&r=Prefixly&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/pet-card?username=worst-emon&i=2&r=Prefixly&mode=dark&v=2026-11-11" width="49%" alt="Prefixly: IP &amp; ASN intelligence console" /></picture></a> <a href="https://github.com/worst-emon/Emon2.0"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-card?username=worst-emon&i=3&r=Emon2.0&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/pet-card?username=worst-emon&i=3&r=Emon2.0&mode=dark&v=2026-11-11" width="49%" alt="Emon2.0: My OWN Portfolio" /></picture></a>
 
-I build software, web applications and useful digital products, and I like turning creative ideas into practical solutions.
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-stack?username=worst-emon&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/pet-stack?username=worst-emon&mode=dark&v=2026-11-11" width="100%" alt="Languages: TypeScript, HTML, JavaScript, Python, CSS, Batchfile" />
+</picture>
 
-- 💻 Working on desktop applications, developer utilities and web-based tools
-- 🔭 Currently exploring **SnipIQ, SubnetIQ, Prefixly and ToolIQ**
-- 🌱 Always learning, experimenting and improving
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-log?username=worst-emon&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/pet-log?username=worst-emon&mode=dark&v=2026-11-11" width="100%" alt="The last 26 weeks of contributions, the streak and the year" />
+</picture>
 
-## Featured Projects
+<a href="https://github.com/worst-emon">GitHub</a>
 
-<p align="center">
-  <a href="https://github.com/worst-emon/SnipIQ"><img width="49%" src="./profile/SnipIQ.svg" alt="SnipIQ" /></a>
-  <a href="https://github.com/worst-emon/SubnetIQ"><img width="49%" src="./profile/SubnetIQ.svg" alt="SubnetIQ" /></a>
-  <a href="https://github.com/worst-emon/Prefixly"><img width="49%" src="./profile/Prefixly.svg" alt="Prefixly" /></a>
-  <a href="https://github.com/worst-emon/Emon2.0"><img width="49%" src="./profile/Emon2.0.svg" alt="Emon2.0" /></a>
-  <a href="https://github.com/worst-emon/bachelor-dot-com"><img width="49%" src="./profile/bachelor-dot-com.svg" alt="bachelor-dot-com" /></a>
-  <a href="https://github.com/worst-emon/mikrotik_CLI_Genarator"><img width="49%" src="./profile/mikrotik_CLI_Genarator.svg" alt="mikrotik_CLI_Genarator" /></a>
-</p>
-
-## Tech Stack
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,js,ts,html,css,react,tailwind,git,github,linux,vscode" height="32" alt="Python, JavaScript, TypeScript, HTML, CSS, React, Tailwind, Git, GitHub, Linux, VS Code" />
-</p>
-
-## GitHub Activity
-
-<p align="center">
-  <img width="49%" src="./profile/stats.svg" alt="GitHub stats" />
-  <img width="49%" src="https://streak-stats.demolab.com?user=worst-emon&theme=github-dark-blue&hide_border=true" alt="GitHub streak" />
-</p>
-
-<p align="center">
-  <img width="100%" src="https://raw.githubusercontent.com/worst-emon/worst-emon/output/github-contribution-grid-snake.svg" alt="Contribution snake animation" />
-</p>
-
----
-
-<p align="center"><i>Building ideas into things that work.</i></p>
+<sub>Code Pet · fed by my real contributions · made with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub>
